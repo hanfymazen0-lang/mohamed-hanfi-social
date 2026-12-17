@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'mohamed_hanfi_social_v1.zip'
+      - 'mohamed_hanfi_social_v1(1).zip'
       - '.github/workflows/build.yml'
 
 jobs:
@@ -23,7 +23,7 @@ jobs:
       - name: Extract Flutter project
         run: |
           mkdir appsrc
-          unzip mohamed_hanfi_social_v1.zip -d appsrc
+          unzip 'mohamed_hanfi_social_v1(1).zip' -d appsrc
           cd appsrc/mohamed_hanfi_social_v1
           flutter create --platforms=android --org com.mohamedhanfi .
           flutter pub get
