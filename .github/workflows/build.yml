@@ -1,0 +1,36 @@
+
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'mohamed_hanfi_social_v1.zip'
+      - '.github/workflows/build.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Extract Flutter project
+        run: |
+          mkdir appsrc
+          unzip mohamed_hanfi_social_v1.zip -d appsrc
+          cd appsrc/mohamed_hanfi_social_v1
+          flutter create --platforms=android --org com.mohamedhanfi .
+          flutter pub get
+          flutter build apk --release
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: mohamed-hanfi-social-apk
+          path: appsrc/mohamed_hanfi_social_v1/build/app/outputs/flutter-apk/app-release.apk
