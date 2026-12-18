@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "744339541098",
+    "project_id": "mohamed-hanfy-social",
+    "storage_bucket": "mohamed-hanfy-social.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:744339541098:android:5e92b7519bc5f1405dce13",
+        "android_client_info": {
+          "package_name": "com.mohamedhanfi.social"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhK9XLZzB61XTeYRRIr4xKJQKV0a6XA5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
