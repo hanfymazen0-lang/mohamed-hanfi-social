@@ -25,7 +25,7 @@ jobs:
           mkdir appsrc
           unzip 'mohamed_hanfi_social_v1(1).zip' -d appsrc
           cd appsrc/mohamed_hanfi_social_v1
-          flutter create --platforms=android --org com.mohamedhanfi .
+          flutter create --platforms=android --org com.mohamedhanfi --project-name social .
           flutter pub get
           flutter build apk --release
 
